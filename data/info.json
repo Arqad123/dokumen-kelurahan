@@ -1,0 +1,23 @@
+{
+  "rak": [
+    {
+      "nama": "Formulir",
+      "isi": "Formulir KK, domisili, SKTM",
+      "akses": "Semua petugas",
+      "folder": 0
+    },
+    {
+      "nama": "Arsip Surat Pengantar",
+      "isi": "Pindaian surat pengantar RT/RW",
+      "akses": "Petugas arsip",
+      "folder": 1
+    }
+  ],
+  "berita": [
+    [
+      "2 Des 2026",
+      "Layanan domisili daring",
+      "Berkas warga diunggah ke folder Arsip."
+    ]
+  ]
+}

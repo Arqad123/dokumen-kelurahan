@@ -1,0 +1,13 @@
+{
+  "name": "dokumen-kelurahan",
+  "version": "1.0.0",
+  "description": "Portal dokumen pelayanan kelurahan (Nextcloud)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "dotenv": "^16.4.5"
+  }
+}
